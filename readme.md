@@ -1,4 +1,4 @@
-# Imagine you are designing a system for smart home devices.\  You have different types of devices, such as:
+# Imagine you are designing a system for smart home devices.  You have different types of devices, such as:
 
 - **Switchable**: Devices that can be turned on or off.
 
